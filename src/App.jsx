@@ -72,9 +72,9 @@ const Linkedin = ({ size = 24, ...props }) => (
 
 const ANIRUDH_DATA = {
   name: "Anirudh Patel",
-  title: "Commercially Minded Marketer | Performance & Growth Marketing",
+  title: "BFSI & Commercial Growth Professional | Account Management & Pipeline Governance",
   subtitle: "PGPM Candidate @ Great Lakes | Ex-HDFC Credila (Highest Performer)",
-  about: "Commercially minded marketer with strong business acumen and a data-led approach to identifying opportunities and driving measurable growth across revenue, customer acquisition, and market expansion.",
+  about: "BFSI & commercial growth professional with experience in account management, consultative selling, and pipeline governance. Combines consumer insights, Odoo ERP, and AI workflows to uncover whitespace, upsell, and close deals.",
   phone: "+91 62635 58264",
   email: "anirudh.ft271016@greatlakes.edu.in",
   linkedin: "https://www.linkedin.com/in/anirudh-patel-474996215",
@@ -85,8 +85,8 @@ const ANIRUDH_DATA = {
       degree: "MBA (PGPM)",
       institution: "Great Lakes Institute of Management, Chennai",
       period: "2026 - 2027",
-      grade: "3.48 / 4.0 CGPA",
-      details: "Focusing on Performance Marketing, Growth Strategy, and Commercial Analytics. Placement Committee Coordinator & Karma Yoga Project Lead."
+      grade: "3.34 / 4.0 CGPA",
+      details: "Focusing on Commercial Growth, Account Management, Odoo ERP, and AI Workflows. Placement Committee Coordinator & Batch Wars Football Winner."
     },
     {
       degree: "BBA (Commerce)",
@@ -117,98 +117,89 @@ const ANIRUDH_DATA = {
       company: "HDFC Credila Financial Services Limited",
       period: "Jun 2024 – Apr 2025",
       location: "Indore, India",
-      description: "Managed an end-to-end portfolio of ₹ 50 Cr, driving funnel conversion from lead qualification to final closing to generate ₹ 30 Cr in top-line disbursement and ₹ 7.5 Cr in Net Lifetime Revenue.",
+      description: "Managed an end-to-end ₹50 Cr overseas-education loan portfolio, driving funnel conversion from account qualification to deal closure to generate ₹30 Cr in disbursements and ₹7.5 Cr in revenue.",
       bullets: [
-        "Managed an end-to-end portfolio of ₹ 50 Cr, driving funnel conversion from lead qualification to final closing to generate ₹ 30 Cr in top-line disbursement and ₹ 7.5 Cr in Net Lifetime Revenue.",
-        "Led a digital process optimisation initiative to build a real-time Excel tracking dashboard, resolving stakeholder gaps and driving a 100% surge in inbound leads.",
-        "Engineered standardised client briefing SOPs and templates adopted office-wide, driving organisational process adoption and building sales enablement toolkits, achieving 300% of target within 11 months.",
-        "Analysed customer profiles and requirements to develop tailored solutions, resolving documentation bottlenecks and sustaining a 45%–55% lead-to-deal sanction ratio."
+        "Managed an end-to-end ₹50 Cr overseas-education loan portfolio, driving funnel conversion from account qualification to deal closure to generate ₹30 Cr in disbursements and ₹7.5 Cr in revenue.",
+        "Analysed client requirements to articulate tailored financing solutions, resolving structural bottlenecks and sustaining a 45%–55% qualification-to-deal conversion ratio.",
+        "Standardised pre-sales pursuit assets, pitch decks, and sales plays adopted office-wide, articulating solution value propositions to achieve 300% of sales target within 11 months.",
+        "Engineered a real-time pursuit and pipeline tracking dashboard in Excel, enforcing strict CRM hygiene and governance to accelerate deal progression and drive a 100% surge in qualified leads."
       ],
-      tags: ["₹50Cr Portfolio", "Funnel Conversion", "Digital Process Optimisation", "Sales Enablement SOPs"],
+      tags: ["₹50Cr Portfolio", "Consultative Selling", "Pipeline Governance", "Pre-Sales Enablement"],
       award: "Highest Performer HDFC Credila (2025)"
     },
     {
       id: "exp-teleperformance",
-      role: "Customer Care Executive",
+      role: "Seller Support Executive",
       company: "Teleperformance",
       period: "Mar 2022 – Sep 2023",
       location: "Indore, India",
-      description: "Advised Flipkart’s 40+ premium Diamond sellers on Ads and promotion strategy for Big Billion Days and festive sales, sustaining 90% Seller SSAT and curbing seller churn.",
+      description: "Managed account engagement and upsell opportunities for 40+ premium Flipkart Diamond accounts (avg. ₹1–2 Cr monthly revenue), executing growth outreach to sustain 90% SSAT and curb churn.",
       bullets: [
-        "Advised Flipkart’s 40+ premium Diamond sellers (Avg ₹1–2Cr monthly sales) on Ads and promotion strategy for Big Billion Days and festive sales, sustaining 90% Seller SSAT and curbing seller churn."
+        "Managed account engagement and upsell opportunities for 40+ premium Flipkart Diamond accounts (avg. ₹1–2 Cr monthly revenue), executing growth outreach to sustain 90% SSAT and curb churn."
       ],
-      tags: ["Flipkart Diamond Sellers", "Ads & Promotion Strategy", "Big Billion Days", "90% Seller SSAT"]
+      tags: ["Flipkart Diamond Accounts", "Account Growth & Upsell", "Churn Reduction", "90% SSAT"]
     }
   ],
   projects: [
     {
-      category: "PERFORMANCE MARKETING & DIGITAL GROWTH",
+      category: "REVENUE SCALE-UP & DIGITAL GROWTH",
       title: "Herbs & Hopes 2026",
       subtitle: "Revenue Scale-Up & Digital Growth Strategy",
-      description: "Formulated a 2x revenue scale-up strategy by analyzing sales data and identifying ads/promotions as drivers of ~70% of sales. Developed full-funnel media plans across Google & Meta Ads alongside SEO/SEM keyword strategy and landing-page redesign.",
+      description: "Built Tableau sales dashboards and ran regression, ANOVA and ANCOVA models to assess purchase intent and target campaigns; digitised sales operations via AI-agent workflows to automate order processing and repeat orders.",
       bullets: [
-        "Analysed sales data using statistical models, identifying ads and promotions as drivers of ~70% of sales to guide the 2x revenue plan.",
-        "Developed a full-funnel media plan across Google Ads and Meta Ads, with pin-code-level targeting and retargeting strategies.",
-        "Designed SEO/SEM keyword strategy, landing-page redesign and campaign calendar to improve search ranking and conversions."
+        "Built Tableau sales dashboards and ran regression, ANOVA and ANCOVA models to assess purchase intent and target campaigns.",
+        "Digitised sales operations via AI-agent workflows to automate order processing and drive repeat orders."
       ],
-      tags: ["Google & Meta Ads", "Full-Funnel Media Plan", "SEO/SEM Strategy", "Statistical Modelling"],
+      tags: ["Tableau Dashboards", "Regression & ANOVA", "AI Order Workflows", "Campaign Targeting"],
       link: "https://anirudh191919.github.io/herbsnhopes-campaign/",
       linkText: "View Live Campaign"
     },
     {
-      category: "GO-TO-MARKET & MARKET ENTRY",
-      title: "3DU Internship 2026",
-      subtitle: "Market Entry & Go-to-Market Strategy",
-      description: "Conducted secondary research across a 36.6 lakh-student market in 15 cities and primary research via expert interviews and netnography. Analyzed survey data in Jamovi, coded qualitative themes in Taguette to define 3 target personas, and presented a 3-tier GTM roadmap to founders.",
-      bullets: [
-        "Conducted secondary research (36.6 lakh-student market, 15 cities, 7 competitors) and primary research via expert interviews and netnography.",
-        "Analysed survey data in Jamovi and coded interviews into themes in Taguette, defining 3 target personas and channel conversion benchmarks.",
-        "Formulated and presented an actionable 3-tier GTM strategy directly to company founders."
-      ],
-      tags: ["GTM Roadmap", "Primary Research", "Jamovi & Taguette", "3 Target Personas"]
-    },
-    {
-      category: "MARKET RESEARCH & RETAIL CHANNEL",
+      category: "MARKET RESEARCH & CHANNEL STRATEGY",
       title: "PepsiCo Internship 2026",
       subtitle: "Market Research & Channel Strategy",
-      description: "Audited 25 retail stores and 28 SKUs on pricing, assortment, SKU availability, and shelf visibility to uncover distribution and merchandising gaps, delivering actionable channel insights for retail growth.",
+      description: "Worked the market on the ground, researching 25 retail accounts and engaging store owners on sales and distribution gaps; identified whitespace and recommended Visicoolers to grow Sting and 7UP volumes.",
       bullets: [
-        "Audited 25 stores & 28 SKUs on pricing, assortment and shelf visibility.",
-        "Identified distribution and merchandising bottlenecks across FMCG channel touchpoints.",
-        "Delivered actionable channel and in-store visibility insights for retail strategy."
+        "Worked the market on the ground, researching 25 retail accounts and engaging store owners on sales and distribution gaps.",
+        "Identified whitespace opportunities and recommended Visicoolers to accelerate Sting and 7UP sales volumes."
       ],
-      tags: ["Retail Store Audit", "28 SKUs Visibility", "Distribution Gaps", "Channel Strategy"]
+      tags: ["25 Retail Accounts", "Whitespace Hunting", "Visicooler Strategy", "Channel Growth"]
     },
     {
-      category: "AGENTIC AI / AUTOMATION",
-      title: "MBA Email & Task Agent",
-      subtitle: "Intelligent Email Filtering & Task Automation",
-      description: "Built an AI agent that monitors MBA college and competition-related emails, filters important and actionable messages, extracts deadlines and required actions, and automatically creates relevant tasks with deadlines in Google Tasks.",
+      category: "ERP & PROCESS SOLUTIONING",
+      title: "ERP Process Design",
+      subtitle: "Student Admission Automation (Odoo ERP)",
+      description: "Mapped 10-step admission process (as-is/to-be) in BPMN 2.0 (Bizagi, Lucid AI); recommended AI document OCR, self-service scheduling and real-time payment reconciliation to cut manual work and configured other live projects in Odoo ERP.",
       bullets: [
-        "Engineered automated workflow monitoring high-volume MBA correspondence.",
-        "Implemented LLM-based parsing to extract action items, submission links, and hard deadlines.",
-        "Direct bidirectional synchronization with Google Tasks API for zero task slippage."
+        "Mapped 10-step admission process (as-is/to-be) in BPMN 2.0 using Bizagi and Lucid AI.",
+        "Recommended AI document OCR, self-service scheduling, and real-time payment reconciliation to cut manual effort, alongside configuring live projects in Odoo ERP."
       ],
-      tags: ["Email Automation", "AI Agent", "Task Management", "API Integration"]
+      tags: ["BPMN 2.0", "Odoo ERP", "Bizagi & Lucid AI", "Process Automation"]
+    },
+    {
+      category: "DIGITAL PROCESS AUTOMATION",
+      title: "AI Email Task Agent 2026",
+      subtitle: "Digital Process Automation",
+      description: "Built an AI agent in Antigravity that reads college emails, extracts deadlines and auto-creates Google Tasks, with guardrails limiting it to read-only access.",
+      bullets: [
+        "Built an AI agent in Antigravity that monitors college emails and extracts deadlines and action items.",
+        "Auto-creates Google Tasks with strict guardrails limiting agent permissions to read-only email access."
+      ],
+      tags: ["Antigravity AI", "Google Tasks API", "Read-Only Guardrails", "Workflow Automation"]
     }
   ],
   skills: [
-    "Performance Marketing (SEO / SEM / Google & Meta Ads)",
-    "Campaign Planning & Market Research",
-    "Customer Acquisition & Funnel Conversion",
-    "Marketing Analytics, Statistical Modeling & Generative AI",
-    "Full-Funnel Media Planning & Channel Strategy",
-    "Market Entry & Go-to-Market (GTM) Strategy",
-    "Marketing Tools: GA4, Search Console, Keyword Planner, Google Trends, Canva, Jamovi, Taguette",
-    "Analytics & Tech Tools: Tableau, Power BI, Advanced Excel, SQL, Python, Antigravity AI, Odoo ERP"
+    "Account Growth: Upsell & Cross-Sell",
+    "Whitespace Hunting & Consultative Selling",
+    "Pipeline Governance & CRM Hygiene",
+    "Digital & AI Solutioning (Odoo ERP, Data)",
+    "Tools: Excel, Tableau, LeadSquared, Bizagi, Antigravity",
+    "Tech & AI Stack: SQL, Claude, Python, Canva AI"
   ],
   certifications: [
-    { title: "Google Analytics Certification", year: "2026", issuer: "Google" },
-    { title: "Google Ads Search Certification", year: "2026", issuer: "Google" },
-    { title: "Social Media Marketing Certification", year: "2026", issuer: "HubSpot Academy" },
-    { title: "Customer-centricity and Interpersonal Skills", year: "2026", issuer: "Wadhwani Foundation" },
-    { title: "Campaign Manager 360 Certification", year: "2026", issuer: "Google" },
-    { title: "Odoo Functional Certification", year: "2026", issuer: "Odoo S.A." }
+    { title: "Customer Centricity and Interpersonal Skills", year: "2026", issuer: "Wadhwani Foundation" },
+    { title: "Odoo Functional Certification", year: "2026", issuer: "Odoo S.A." },
+    { title: "Google Analytics Certification", year: "2026", issuer: "Google" }
   ],
   certificates: [
     {
@@ -252,7 +243,7 @@ const ANIRUDH_DATA = {
       date: "2026",
       category: "Internships & Live Projects",
       image: "/assets/images/Certificates/PepsiCo.png",
-      description: "Awarded for outstanding participation and dedication to the retail market research and channel strategy micro-internship auditing 25 stores and 28 SKUs."
+      description: "Awarded for ground market research across 25 retail accounts, uncovering distribution gaps and recommending Visicoolers to grow Sting and 7UP volumes."
     },
     {
       id: "cert-iim-ranchi",
@@ -325,28 +316,28 @@ const ANIRUDH_DATA = {
       category: "work"
     },
     {
-      title: "Consulting Case Competition Finalist",
-      detail: "Selected as finalist in the Consulting Case Competition at Great Lakes Chennai (GLIM C | 2026).",
-      category: "college"
-    },
-    {
       title: "Rest In Pitch Finalist",
       detail: "Finalist in the 'Rest In Pitch' case competition event at Great Lakes Chennai (GLIM C | 2026).",
       category: "college"
     },
     {
-      title: "Hyrox 1st runner-up",
-      detail: "Secured 1st runner-up place at the Hyrox fitness challenge held at GLIM Chennai (GLIM C | 2026).",
+      title: "Consulting Case Competition Finalist",
+      detail: "Selected as finalist in the Consulting Case Competition at Great Lakes Chennai (GLIM C | 2026).",
+      category: "college"
+    },
+    {
+      title: "WINNER Batch Wars Football",
+      detail: "Champion at the Batch Wars Football tournament held at Great Lakes Chennai (GLIM C | 2026).",
       category: "sports"
     },
     {
-      title: "INDIA U-18 Asian School Championship Football Trial",
-      detail: "Selected to represent India at the U-18 Asian School Championship Football selection camp (2019).",
+      title: "HYROX 1st Runner-up",
+      detail: "Secured 1st Runner-up place at the HYROX fitness challenge held at Great Lakes Chennai (GLIM C | 2026).",
       category: "sports"
     },
     {
-      title: "100% Sports Scholarship from EHIS",
-      detail: "Recipient of 100% Sports Scholarship for outstanding athletic merit from EHIS (2019).",
+      title: "INDIA U-18 Nationals & Asian School Championship Football Trial",
+      detail: "Selected for the India U-18 Nationals & Asian School Championship Football selection trial (2019).",
       category: "sports"
     }
   ],
@@ -355,13 +346,7 @@ const ANIRUDH_DATA = {
       role: "Placement Committee Coordinator",
       organization: "Great Lakes Institute of Management, Chennai",
       year: "2026",
-      details: "Designed training evaluation tests, organised workshops and events, conducted skill-gap diagnostics and curated targeted learning paths to improve peers' performance."
-    },
-    {
-      role: "Project Lead Karma Yoga",
-      organization: "Great Lakes Institute of Management, Chennai",
-      year: "2026",
-      details: "Leading socio-economic research, village immersion, and community development under the GLIM experiential leadership program."
+      details: "Reached out to recruiters and coordinated company hiring processes; organised workshops and events, and ran skill-gap diagnostics to improve placement readiness."
     },
     {
       role: "Football Team Captain (National, State & District)",
@@ -477,9 +462,9 @@ const ANIRUDH_DATA = {
     }
   ],
   extraCurriculars: [
-    "Football (Former National Player)",
-    "Investor & Trader",
-    "Esports gaming"
+    "Football",
+    "Esports",
+    "Investor & Trader"
   ],
   languages: [
     { name: "English", level: "Advanced" },
@@ -720,7 +705,7 @@ function App() {
           <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
             {[
               { id: 'projects', label: 'Projects' },
-              { id: 'about', label: 'Marketing Strengths' },
+              { id: 'about', label: 'Commercial Strengths' },
               { id: 'credentials', label: 'Certifications' },
               { id: 'journey', label: 'My Journey' },
               { id: 'sports-spotlight', label: 'Sports Leadership' },
@@ -768,7 +753,7 @@ function App() {
           <div className="md:hidden border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-4 py-4 space-y-2 transition-colors duration-300">
             {[
               { id: 'projects', label: 'Projects' },
-              { id: 'about', label: 'Marketing Strengths' },
+              { id: 'about', label: 'Commercial Strengths' },
               { id: 'credentials', label: 'Certifications' },
               { id: 'journey', label: 'My Journey' },
               { id: 'sports-spotlight', label: 'Sports Leadership' },
@@ -793,12 +778,12 @@ function App() {
         )}
       </header>
 
-      {/* Hero Section - Repositioned for Marketing Leadership */}
+      {/* Hero Section - Repositioned for BFSI & Commercial Growth */}
       <section id="hero" className="max-w-5xl mx-auto px-4 pt-8 pb-8 md:pt-14 md:pb-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
         <div className="md:col-span-7 text-center md:text-left order-2 md:order-1">
           <div className="flex flex-wrap items-center gap-2 justify-center md:justify-start mb-3">
             <span className="inline-block px-3 py-1 text-xs font-bold bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 rounded-full uppercase tracking-wider">
-              Marketing & Growth Strategist
+              BFSI & Commercial Growth
             </span>
             <span className="inline-block px-2.5 py-1 text-xs font-bold bg-blue-100 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 rounded-full">
               PGPM @ Great Lakes
@@ -832,7 +817,7 @@ function App() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-200 rounded-lg px-5 py-2.5 font-semibold transition-all duration-200 shadow-sm text-sm"
             >
               <TrendingUp size={16} className="text-emerald-500" />
-              Explore Marketing Projects
+              Explore Key Projects
             </a>
           </div>
 
@@ -879,10 +864,10 @@ function App() {
             </div>
             <h2 className="text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white flex items-center gap-2 justify-center md:justify-start">
               <Code className="text-emerald-500" size={28} />
-              Marketing & Growth Projects
+              Commercial Growth, ERP & AI Projects
             </h2>
             <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-2 max-w-xl leading-relaxed">
-              Hands-on go-to-market strategies, performance marketing campaigns, retail channel audits, and agentic AI systems.
+              Hands-on commercial growth strategies, retail whitespace hunting, BPMN 2.0 / Odoo ERP solutioning, and AI workflow automation.
             </p>
           </div>
           <div className="flex justify-center md:justify-end">
@@ -979,20 +964,20 @@ function App() {
 
       <hr className="max-w-5xl mx-auto border-zinc-200 dark:border-zinc-900" />
 
-      {/* Marketing Strengths & Core Profile */}
+      {/* Commercial Strengths & Core Profile */}
       <section id="about" className="max-w-5xl mx-auto px-4 py-14 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
           <div className="md:col-span-4">
             <h2 className="text-2xl font-bold tracking-tight mb-4 flex items-center gap-2">
               <span className="w-1.5 h-6 bg-emerald-500 rounded-full"></span>
-              Marketing Strengths
+              Commercial Strengths
             </h2>
             <div className="space-y-4 text-zinc-600 dark:text-zinc-400 leading-relaxed text-sm">
               <p>
                 {ANIRUDH_DATA.about}
               </p>
               <p>
-                Professional experience spanning <strong>29 months</strong>, including managing an end-to-end portfolio of <strong>₹50 Cr</strong> at HDFC Credila (driving ₹30 Cr disbursements & 300% of target) and advising Flipkart’s <strong>40+ premier Diamond sellers</strong> on high-impact Ads and promotions strategy during Big Billion Days.
+                Professional experience spanning <strong>29 months</strong>, including managing an end-to-end <strong>₹50 Cr</strong> overseas-education loan portfolio at HDFC Credila (₹30 Cr disbursements, ₹7.5 Cr revenue & 300% of sales target) and driving account engagement and upsell for <strong>40+ Flipkart Diamond accounts</strong> at Teleperformance.
               </p>
             </div>
 
@@ -1004,15 +989,15 @@ function App() {
               </div>
               <div className="p-3 rounded-lg bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-center">
                 <span className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 block">300%</span>
-                <span className="text-[10px] uppercase font-bold text-zinc-400">Annual Target Hit</span>
+                <span className="text-[10px] uppercase font-bold text-zinc-400">Sales Target Hit</span>
               </div>
               <div className="p-3 rounded-lg bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-center">
                 <span className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 block">40+</span>
-                <span className="text-[10px] uppercase font-bold text-zinc-400">Diamond Sellers Advised</span>
+                <span className="text-[10px] uppercase font-bold text-zinc-400">Diamond Accounts Managed</span>
               </div>
               <div className="p-3 rounded-lg bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-center">
                 <span className="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 block">90%</span>
-                <span className="text-[10px] uppercase font-bold text-zinc-400">Seller SSAT Maintained</span>
+                <span className="text-[10px] uppercase font-bold text-zinc-400">SSAT Sustained</span>
               </div>
             </div>
 
@@ -1045,7 +1030,7 @@ function App() {
             <div>
               <h2 className="text-2xl font-bold tracking-tight mb-6 flex items-center gap-2">
                 <span className="w-1.5 h-6 bg-emerald-500 rounded-full"></span>
-                Key Skills & Marketing Competencies
+                Key Skills & Core Competencies
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {ANIRUDH_DATA.skills.map((skill, idx) => (
@@ -1212,7 +1197,7 @@ function App() {
                 <span className="font-extrabold text-zinc-900 dark:text-white">Great Lakes (PGPM)</span>
                 <span className="px-2 py-0.5 text-xs font-semibold rounded bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400">2026 - 2027</span>
               </div>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5 font-medium">Chennai, India • Marketing & Analytics Candidate (3.48 CGPA)</p>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5 font-medium">Chennai, India • Commercial Growth & Analytics (3.34 CGPA)</p>
             </button>
 
             {/* 2. Credila Work */}
@@ -1244,7 +1229,7 @@ function App() {
                 <span className="font-extrabold text-zinc-900 dark:text-white">Teleperformance</span>
                 <span className="px-2 py-0.5 text-xs font-semibold rounded bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400">2022 - 2023</span>
               </div>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5 font-medium">Customer Care Executive • Flipkart Diamond Sellers (90% SSAT)</p>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5 font-medium">Seller Support Executive • Flipkart Diamond Accounts (90% SSAT)</p>
             </button>
 
             {/* 4. Undergrad BBA */}
@@ -1293,19 +1278,19 @@ function App() {
                 </div>
                 <div className="flex gap-4 text-xs font-semibold text-zinc-500 dark:text-zinc-400">
                   <span className="flex items-center gap-1"><MapPin size={14} /> Chennai</span>
-                  <span className="flex items-center gap-1"><Award size={14} /> CGPA: 3.48 / 4.0</span>
+                  <span className="flex items-center gap-1"><Award size={14} /> CGPA: 3.34 / 4.0</span>
                 </div>
                 <p className="text-sm text-zinc-650 dark:text-zinc-400 leading-relaxed">
-                  Focusing on Performance Marketing, Growth Strategy, and Advanced Commercial Analytics. Extensively engaged in student governance and live experiential business consultancies.
+                  Focusing on BFSI & Commercial Growth, Consultative Selling, Odoo ERP solutioning, and AI workflow automation. Actively involved in corporate outreach and campus athletics.
                 </p>
                 <div className="border-t border-zinc-100 dark:border-zinc-900 pt-4">
-                  <h4 className="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-2">Key Positions & Competitions:</h4>
+                  <h4 className="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-2">Key Positions & Achievements:</h4>
                   <ul className="list-disc pl-5 space-y-2 text-xs text-zinc-550 dark:text-zinc-400">
-                    <li><strong>Placement Committee Coordinator</strong> (2026) - Designed training evaluation tests, organised workshops and events, conducted skill-gap diagnostics and curated targeted learning paths.</li>
-                    <li><strong>Project Lead Karma Yoga</strong> (2026) - Supervised socio-economic research, village immersion, and community development.</li>
+                    <li><strong>Placement Committee Coordinator</strong> (2026) - Reached out to recruiters and coordinated company hiring processes; organised workshops and events, and ran skill-gap diagnostics to improve placement readiness.</li>
                     <li><strong>Consulting Case Competition Finalist</strong> (GLIM C | 2026) - Strategic consulting and business problem-solving.</li>
-                    <li><strong>Rest In Pitch Finalist</strong> (GLIM C | 2026) - Live business pitching and market strategy.</li>
-                    <li><strong>Hyrox 1st runner-up</strong> (GLIM C | 2026) - Fitness and endurance challenge.</li>
+                    <li><strong>Rest In Pitch Finalist</strong> (GLIM C | 2026) - Live business pitching and commercial strategy.</li>
+                    <li><strong>WINNER Batch Wars Football</strong> (GLIM C | 2026) - Champion at the campus football tournament.</li>
+                    <li><strong>HYROX 1st Runner-up</strong> (GLIM C | 2026) - Fitness and endurance challenge.</li>
                   </ul>
                 </div>
                 {/* Associated Photos Strip */}
@@ -1352,10 +1337,10 @@ function App() {
                 <div className="border-t border-zinc-100 dark:border-zinc-900 pt-4">
                   <h4 className="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-2">Key Achievements & Roles:</h4>
                   <ul className="list-disc pl-5 space-y-2 text-xs text-zinc-550 dark:text-zinc-400">
-                    <li>Managed an end-to-end portfolio of <strong>₹50 Cr</strong>, driving funnel conversion from lead qualification to final closing to generate <strong>₹30 Cr in top-line disbursement</strong> and ₹7.5 Cr in Net Lifetime Revenue.</li>
-                    <li>Led a digital process optimisation initiative to build a <strong>real-time Excel tracking dashboard</strong>, resolving stakeholder gaps and driving a <strong>100% surge in inbound leads</strong>.</li>
-                    <li>Engineered standardised client briefing SOPs and templates adopted office-wide, driving sales enablement toolkits and achieving <strong>300% of target within 11 months</strong>.</li>
-                    <li>Analysed customer profiles and requirements to develop tailored solutions, resolving documentation bottlenecks and sustaining a <strong>45%–55%</strong> lead-to-deal sanction ratio.</li>
+                    <li>Managed an end-to-end <strong>₹50 Cr</strong> overseas-education loan portfolio, driving funnel conversion from account qualification to deal closure to generate <strong>₹30 Cr in disbursements</strong> and <strong>₹7.5 Cr in revenue</strong>.</li>
+                    <li>Analysed client requirements to articulate tailored financing solutions, resolving structural bottlenecks and sustaining a <strong>45%–55%</strong> qualification-to-deal conversion ratio.</li>
+                    <li>Standardised pre-sales pursuit assets, pitch decks, and sales plays adopted office-wide, articulating solution value propositions to achieve <strong>300% of sales target within 11 months</strong>.</li>
+                    <li>Engineered a <strong>real-time pursuit and pipeline tracking dashboard in Excel</strong>, enforcing strict CRM hygiene and governance to accelerate deal progression and drive a <strong>100% surge in qualified leads</strong>.</li>
                   </ul>
                 </div>
               </div>
@@ -1370,17 +1355,16 @@ function App() {
                 </div>
                 <div className="flex gap-4 text-xs font-semibold text-zinc-500 dark:text-zinc-400">
                   <span className="flex items-center gap-1"><MapPin size={14} /> Indore, India</span>
-                  <span className="flex items-center gap-1"><User size={14} /> Customer Care Executive</span>
+                  <span className="flex items-center gap-1"><User size={14} /> Seller Support Executive</span>
                 </div>
                 <p className="text-sm text-zinc-650 dark:text-zinc-400 leading-relaxed">
-                  Assigned to retention and account growth of premier e-commerce Diamond seller portfolios for Flipkart.
+                  Assigned to account engagement, retention, and upsell growth for premier Flipkart Diamond e-commerce accounts.
                 </p>
                 <div className="border-t border-zinc-100 dark:border-zinc-900 pt-4">
                   <h4 className="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-2">Roles & Metrics:</h4>
                   <ul className="list-disc pl-5 space-y-2 text-xs text-zinc-550 dark:text-zinc-400">
-                    <li>Advised Flipkart’s <strong>40+ premium Diamond sellers</strong> (Avg ₹1–2Cr monthly sales) on <strong>Ads and promotion strategy</strong> for Big Billion Days and festive sales.</li>
-                    <li>Sustained <strong>90% Seller SSAT</strong> across high-value accounts and curbed merchant competitor migration.</li>
-                    <li>Addressed merchant operational escalations and resolved advertising and transaction bottlenecks to safeguard account health.</li>
+                    <li>Managed account engagement and upsell opportunities for <strong>40+ premium Flipkart Diamond accounts</strong> (avg. ₹1–2 Cr monthly revenue), executing growth outreach to sustain <strong>90% SSAT</strong> and curb churn.</li>
+                    <li>Addressed merchant operational escalations and resolved account bottlenecks to protect retention and lifetime revenue.</li>
                   </ul>
                 </div>
               </div>
@@ -1669,7 +1653,7 @@ function App() {
           Let's Work Together
         </h2>
         <p className="text-sm text-zinc-500 dark:text-zinc-400 text-center mb-12 max-w-md mx-auto">
-          Feel free to download my updated marketing resume, connect on LinkedIn, or drop a message directly using the form below.
+          Feel free to download my updated resume, connect on LinkedIn, or drop a message directly using the form below.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-5 gap-12 items-start">
@@ -1687,7 +1671,7 @@ function App() {
                 Executive Resume
               </h3>
               <p className="text-xs text-zinc-550 dark:text-zinc-400 leading-relaxed mb-6">
-                Download my latest verified marketing resume containing performance metrics, project breakdowns, and qualifications.
+                Download my latest verified resume covering BFSI account management, consultative selling, Odoo ERP, and AI workflow automation.
               </p>
               <a 
                 href={ANIRUDH_DATA.resumeUrl} 
@@ -1800,7 +1784,7 @@ function App() {
                   value={formMessage}
                   onChange={(e) => setFormMessage(e.target.value)}
                   disabled={formStatus === 'submitting'}
-                  placeholder="How can we collaborate on growth or marketing?"
+                  placeholder="How can we collaborate on commercial growth, BFSI, or AI?"
                   className="w-full bg-[#ffffff] dark:bg-[#09090b] border border-zinc-200 dark:border-zinc-800 rounded-lg px-4 py-2.5 text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500 text-zinc-950 dark:text-zinc-100 transition-all"
                 />
               </div>
@@ -1850,7 +1834,7 @@ function App() {
         <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
           <p>© {new Date().getFullYear()} {ANIRUDH_DATA.name}. All rights reserved.</p>
           <div className="flex items-center gap-1">
-            Made with <Heart size={12} className="text-rose-500 fill-rose-500 animate-pulse mx-0.5" /> for Performance Marketing & Great Lakes PGPM Journey
+            Made with <Heart size={12} className="text-rose-500 fill-rose-500 animate-pulse mx-0.5" /> for BFSI, Commercial Growth & Great Lakes PGPM Journey
           </div>
           <div className="flex gap-4">
             <a href={ANIRUDH_DATA.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-zinc-800 dark:hover:text-white transition-colors">LinkedIn</a>
